@@ -17,6 +17,8 @@ from streamlit_template_pkg.data_utils import (
 )
 from streamlit_template_pkg.visualizations import create_institution_bar_chart
 
+st.set_page_config(page_title="Degrees Over Time")
+
 # Load cached data
 df = load_awards_data(CSV_PATH)
 
